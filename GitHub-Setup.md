@@ -1,8 +1,8 @@
-# GitHub Setup
+# GitHub Account Setup
 
-GitHub is a platform for storing, managing, and sharing code. You can use a personal GitHub account throughout your degree program to complete coursework, build a portfolio of projects, and demonstrate your technical skills to prospective employers.
+[**GitHub**](https://github.com/) is a platform for storing, managing, and sharing code. You can use a personal GitHub account throughout your degree program to complete coursework, build a portfolio of projects, and demonstrate your technical skills to prospective employers.
 
-Start with the section that applies to you:
+To set up your GitHub account, start with the section that best applies to you:
 
 - **New to GitHub?** Begin with [**Create a New GitHub Account**](#create-a-new-github-account).
 
