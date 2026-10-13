@@ -8,7 +8,7 @@ Start with the section that applies to you:
 
 - **Already have a GitHub?** Start at [**Configure your GitHub account**](#configure-your-github-account).
 
-Steps 3–5, are optional unless your course instructions [**Brightspace**](https://https://learn.snhu.edu/d2l/home) state otherwise.
+Steps 3–5 are optional unless your course instructions in [**Brightspace**](https://https://learn.snhu.edu/d2l/home) state otherwise.
 
 ## Table of Contents <!-- omit from toc -->
 
