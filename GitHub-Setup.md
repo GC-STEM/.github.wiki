@@ -14,9 +14,10 @@ Steps 3–5 are optional unless your course instructions in [**Brightspace**](ht
 
 1. [Create a new GitHub account](#create-a-new-github-account)
 2. [Configure your GitHub account](#configure-your-github-account)
-3. [Customize your GitHub profile (optional)](#customize-your-github-profile-optional)
-4. [Apply for GitHub Education benefits (optional)](#apply-for-github-education-benefits-optional)
-5. [Learn more about GitHub (optional)](#learn-more-about-github-optional)
+3. [Verify your GitHub account](#verify-your-github-account)
+4. [Customize your GitHub profile (optional)](#customize-your-github-profile-optional)
+5. [Apply for GitHub Education benefits (optional)](#apply-for-github-education-benefits-optional)
+6. [Learn more about GitHub (optional)](#learn-more-about-github-optional)
 
 ## Create a new GitHub account
 
@@ -99,6 +100,12 @@ GitHub requires users who contribute code to configure [two-factor authenticatio
 
 > [!WARNING]
 > Do not share your password, passkey, authentication codes, or recovery codes with anyone. Neither GitHub nor SNHU will ever ask you for this information. If someone asks for it, report the request to GitHub and SNHU immediately.
+
+## Verify your GitHub account
+
+{{SME TODO: Add instructions for verifying the GitHub account.}}
+
+---
 
 ## Customize your GitHub profile (optional)
 
