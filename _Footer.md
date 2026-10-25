@@ -1,6 +1,6 @@
 <!-- markdownlint-disable-file MD041 -->
 
-[**STEM Wiki**](Home) · [**CS Wiki**](https://github.com/GC-STEM/cs000/wiki) · [**IT Wiki**](https://github.com/GC-STEM/it000/wiki)
+[**STEM Wiki**](Home) · [**CS Wiki**](https://github.com/GC-STEM/crs000/wiki) · [**IT Wiki**](https://github.com/GC-STEM/it000/wiki)
 
 **Return to an IT course repo**: [IT-140](https://github.com/GC-STEM/it140) · [IT-145](https://github.com/GC-STEM/it145)
 
